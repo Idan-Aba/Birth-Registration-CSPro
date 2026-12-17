@@ -1,0 +1,1373 @@
+{
+  "software": "CSPro",
+  "version": 8.1,
+  "fileType": "dictionary",
+  "name": "BIRTHREGISTRATION_DICT",
+  "labels": [ { "text": "BirthRegistration" } ],
+  "security": {
+    "allowDataManagerModifications": true,
+    "allowExport": true,
+    "cachedPasswordMinutes": 0,
+    "settings": "2cbb88757bcd3c2c4576139ef50bf7271f60824704c3133255eca9c3f3392eef"
+  },
+  "readOptimization": true,
+  "recordType": {
+    "start": 1,
+    "length": 1
+  },
+  "defaults": {
+    "decimalMark": true,
+    "zeroFill": false
+  },
+  "relativePositions": true,
+  "levels": [
+    {
+      "name": "BIRTH_REG_LEVEL",
+      "labels": [ { "text": "Birth Registration" } ],
+      "ids": {
+        "items": [
+          {
+            "name": "CERT_NO",
+            "labels": [ { "text": "Birth Certificate No." } ],
+            "contentType": "numeric",
+            "start": 2,
+            "length": 15,
+            "zeroFill": false
+          },
+          {
+            "name": "REG_CENTRE_CODE",
+            "labels": [ { "text": "Registration Centre Code" } ],
+            "contentType": "numeric",
+            "start": 17,
+            "length": 2,
+            "zeroFill": true
+          },
+          {
+            "name": "REG_CENTRE_NAME",
+            "labels": [ { "text": "Registration Centre Name" } ],
+            "contentType": "alpha",
+            "start": 19,
+            "length": 20
+          },
+          {
+            "name": "VILLAGE_CODE",
+            "labels": [ { "text": "Village From Code" } ],
+            "contentType": "numeric",
+            "start": 39,
+            "length": 1,
+            "zeroFill": false
+          },
+          {
+            "name": "VILLAGE_NAME",
+            "labels": [ { "text": "Village From Name" } ],
+            "contentType": "alpha",
+            "start": 40,
+            "length": 20
+          },
+          {
+            "name": "LGA_CODE",
+            "labels": [ { "text": "Local Government Area Code" } ],
+            "contentType": "numeric",
+            "start": 60,
+            "length": 3,
+            "zeroFill": true
+          },
+          {
+            "name": "LGA_NAME",
+            "labels": [ { "text": "Local Government Area Name" } ],
+            "contentType": "alpha",
+            "start": 63,
+            "length": 15
+          },
+          {
+            "name": "STATE_CODE",
+            "labels": [ { "text": "State Code" } ],
+            "contentType": "numeric",
+            "start": 78,
+            "length": 3,
+            "zeroFill": true
+          },
+          {
+            "name": "STATE_NAME",
+            "labels": [ { "text": "State Name" } ],
+            "contentType": "alpha",
+            "start": 81,
+            "length": 15
+          },
+          {
+            "name": "REG_VOLUME",
+            "labels": [ { "text": "Birth Register Volume" } ],
+            "contentType": "alpha",
+            "start": 96,
+            "length": 10
+          },
+          {
+            "name": "ENTRY_NUMBER",
+            "labels": [ { "text": "Entry Number" } ],
+            "contentType": "alpha",
+            "start": 106,
+            "length": 10
+          },
+          {
+            "name": "REG_DAY",
+            "labels": [ { "text": "Registration Day" } ],
+            "contentType": "numeric",
+            "start": 116,
+            "length": 2,
+            "zeroFill": true
+          },
+          {
+            "name": "REG_MONTH",
+            "labels": [ { "text": "Registration Month" } ],
+            "contentType": "numeric",
+            "start": 118,
+            "length": 2,
+            "zeroFill": true
+          },
+          {
+            "name": "REG_YEAR",
+            "labels": [ { "text": "Registration Year" } ],
+            "contentType": "numeric",
+            "start": 120,
+            "length": 4,
+            "zeroFill": false
+          }
+        ]
+      },
+      "records": [
+        {
+          "name": "CHILD_REC",
+          "labels": [ { "text": "Particulars of Child" } ],
+          "recordType": "1",
+          "occurrences": {
+            "required": true,
+            "maximum": 1
+          },
+          "items": [
+            {
+              "name": "Q1_CHILD_NAME",
+              "labels": [ { "text": "Name of Child (Surname first)" } ],
+              "contentType": "alpha",
+              "length": 45
+            },
+            {
+              "name": "Q2_CHILD_DOB",
+              "labels": [ { "text": "Date of Birth" } ],
+              "contentType": "numeric",
+              "length": 8,
+              "zeroFill": true
+            },
+            {
+              "name": "Q2_CHILD_DOB_DAY",
+              "labels": [ { "text": "Child Birth Day" } ],
+              "contentType": "numeric",
+              "subitem": true,
+              "subitemOffset": 0,
+              "length": 2,
+              "zeroFill": true
+            },
+            {
+              "name": "Q2_CHILD_DOB_MONTH",
+              "labels": [ { "text": "Child Birth Month" } ],
+              "contentType": "numeric",
+              "subitem": true,
+              "subitemOffset": 2,
+              "length": 2,
+              "zeroFill": true
+            },
+            {
+              "name": "Q2_CHILD_DOB_YEAR",
+              "labels": [ { "text": "Child Birth Year" } ],
+              "contentType": "numeric",
+              "subitem": true,
+              "subitemOffset": 4,
+              "length": 4,
+              "zeroFill": true
+            },
+            {
+              "name": "Q3_CHILD_SEX",
+              "labels": [ { "text": "Sex of Child" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q3_CHILD_SEX_VS1",
+                  "labels": [ { "text": "Sex of Child" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Male" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Female" } ],
+                      "pairs": [ { "value": "2" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q4A_PLACE_OCC",
+              "labels": [ { "text": "Place of Occurrence" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q4A_PLACE_OCC_VS1",
+                  "labels": [ { "text": "Place of Occurrence" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Maternity Home" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Hospital" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "At Home" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Traditional Doctor's Place" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Others" } ],
+                      "pairs": [ { "value": "5" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q4A_PLACE_OTHERS",
+              "labels": [ { "text": "Place of occurrence (Others specify)" } ],
+              "contentType": "alpha",
+              "length": 25
+            },
+            {
+              "name": "Q4B_VILLAGE_NAME",
+              "labels": [ { "text": "Village/Town (In Registration Area)" } ],
+              "contentType": "alpha",
+              "length": 30
+            },
+            {
+              "name": "Q5_TYPE_OF_BIRTH",
+              "labels": [ { "text": "Type of Birth" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q5_TYPE_OF_BIRTH_VS1",
+                  "labels": [ { "text": "Type of Birth" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Single" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Multiple" } ],
+                      "pairs": [ { "value": "2" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q6_BIRTH_ORDER",
+              "labels": [ { "text": "Birth Order" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false
+            }
+          ]
+        },
+        {
+          "name": "MOTHER_REC",
+          "labels": [ { "text": "Particulars of Mother" } ],
+          "recordType": "2",
+          "occurrences": {
+            "required": true,
+            "maximum": 1
+          },
+          "items": [
+            {
+              "name": "Q7_MOTHER_NAME",
+              "labels": [ { "text": "Name in Full (Surname First)" } ],
+              "contentType": "alpha",
+              "length": 50
+            },
+            {
+              "name": "Q7B_MOTHER_PHONE",
+              "labels": [ { "text": "Phone No." } ],
+              "contentType": "alpha",
+              "length": 11
+            },
+            {
+              "name": "Q8_MOTHER_ADDR",
+              "labels": [ { "text": "Address of Usual Place of Residence" } ],
+              "contentType": "alpha",
+              "length": 50
+            },
+            {
+              "name": "Q8B_MOTHER_NIN",
+              "labels": [ { "text": "National ID" } ],
+              "contentType": "alpha",
+              "length": 11
+            },
+            {
+              "name": "Q9_MOTHER_AGE",
+              "labels": [ { "text": "Age at Birth of Child" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": false
+            },
+            {
+              "name": "Q10_MOTHER_MARITAL",
+              "labels": [ { "text": "Marital Status" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q10_MOTHER_MARITAL_VS1",
+                  "labels": [ { "text": "Marital Status" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Single" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Married" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Separated" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Divorced" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Widowed" } ],
+                      "pairs": [ { "value": "5" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q11_MOTHER_NATI",
+              "labels": [ { "text": "Nationality" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q11_MOTHER_NATI_VS1",
+                  "labels": [ { "text": "Nationality" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Nigerian" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Non Nigerian" } ],
+                      "pairs": [ { "value": "2" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q12A_MOTHER_STATE",
+              "labels": [ { "text": "State of Origin (If Nigerian)" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "MOTH_STATE_VS1",
+                  "labels": [ { "text": "State of Origin" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Abia" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Adamawa" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Akwa Ibom" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Anambra" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Bauchi" } ],
+                      "pairs": [ { "value": "5" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Bayelsa" } ],
+                      "pairs": [ { "value": "6" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Benue" } ],
+                      "pairs": [ { "value": "7" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Borno" } ],
+                      "pairs": [ { "value": "8" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Cross River" } ],
+                      "pairs": [ { "value": "9" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Delta" } ],
+                      "pairs": [ { "value": "10" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ebonyi" } ],
+                      "pairs": [ { "value": "11" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Edo" } ],
+                      "pairs": [ { "value": "12" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ekiti" } ],
+                      "pairs": [ { "value": "13" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Enugu" } ],
+                      "pairs": [ { "value": "14" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Gombe" } ],
+                      "pairs": [ { "value": "15" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Imo" } ],
+                      "pairs": [ { "value": "16" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Jigawa" } ],
+                      "pairs": [ { "value": "17" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kaduna" } ],
+                      "pairs": [ { "value": "18" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kano" } ],
+                      "pairs": [ { "value": "19" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Katsina" } ],
+                      "pairs": [ { "value": "20" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kebbi" } ],
+                      "pairs": [ { "value": "21" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kogi" } ],
+                      "pairs": [ { "value": "22" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kwara" } ],
+                      "pairs": [ { "value": "23" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Lagos" } ],
+                      "pairs": [ { "value": "24" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Nasarawa" } ],
+                      "pairs": [ { "value": "25" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Niger" } ],
+                      "pairs": [ { "value": "26" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ogun" } ],
+                      "pairs": [ { "value": "27" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ondo" } ],
+                      "pairs": [ { "value": "28" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Osun" } ],
+                      "pairs": [ { "value": "29" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Oyo" } ],
+                      "pairs": [ { "value": "30" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Plateau" } ],
+                      "pairs": [ { "value": "31" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Rivers" } ],
+                      "pairs": [ { "value": "32" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Sokoto" } ],
+                      "pairs": [ { "value": "33" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Taraba" } ],
+                      "pairs": [ { "value": "34" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Yobe" } ],
+                      "pairs": [ { "value": "35" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Zamfara" } ],
+                      "pairs": [ { "value": "36" } ]
+                    },
+                    {
+                      "labels": [ { "text": "FCT Abuja" } ],
+                      "pairs": [ { "value": "37" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q12B_MOTHER_ORIGIN",
+              "labels": [ { "text": "Ethnic Origin" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "MOTH_ETHNIC_VS1",
+                  "labels": [ { "text": "Ethnic Origin" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Hausa" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Yoruba" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Igbo" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Fulani" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ijaw (Izon)" } ],
+                      "pairs": [ { "value": "5" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kanuri" } ],
+                      "pairs": [ { "value": "6" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ibibio" } ],
+                      "pairs": [ { "value": "7" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tiv" } ],
+                      "pairs": [ { "value": "8" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Edo (Bini)" } ],
+                      "pairs": [ { "value": "9" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Nupe" } ],
+                      "pairs": [ { "value": "10" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Urhobo" } ],
+                      "pairs": [ { "value": "11" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Igala" } ],
+                      "pairs": [ { "value": "12" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Idoma" } ],
+                      "pairs": [ { "value": "13" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ebira" } ],
+                      "pairs": [ { "value": "14" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Gbagyi (Gwari)" } ],
+                      "pairs": [ { "value": "15" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Jukun" } ],
+                      "pairs": [ { "value": "16" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Anang" } ],
+                      "pairs": [ { "value": "17" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Efik" } ],
+                      "pairs": [ { "value": "18" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Berom" } ],
+                      "pairs": [ { "value": "19" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Itsekiri" } ],
+                      "pairs": [ { "value": "20" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Esan" } ],
+                      "pairs": [ { "value": "21" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Isoko" } ],
+                      "pairs": [ { "value": "22" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ekoi" } ],
+                      "pairs": [ { "value": "23" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Mumuye" } ],
+                      "pairs": [ { "value": "24" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Babur / Bura" } ],
+                      "pairs": [ { "value": "25" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tangale" } ],
+                      "pairs": [ { "value": "26" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tarok" } ],
+                      "pairs": [ { "value": "27" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Eggon" } ],
+                      "pairs": [ { "value": "28" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Other Nigerian Ethnic Group" } ],
+                      "pairs": [ { "value": "98" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Not Applicable (Non-Nigerian)" } ],
+                      "pairs": [ { "value": "99" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q13A_MOTHER_LIT",
+              "labels": [ { "text": "Literate/Illiterate" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q13A_MOTHER_LIT_VS1",
+                  "labels": [ { "text": "Literate/Illiterate" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Literate" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Illiterate" } ],
+                      "pairs": [ { "value": "2" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q13B_MOTHER_EDU",
+              "labels": [ { "text": "Level of Education (If Literate)" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q13B_MOTHER_EDU_VS1",
+                  "labels": [ { "text": "Level of Education (If Literate)" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Quranic" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Primary School" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Secondary School" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tertiary " } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Post Graduate" } ],
+                      "pairs": [ { "value": "5" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q14_MOTHER_OCCU",
+              "labels": [ { "text": "Occupation" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "Q14_MOTHER_OCCU_VS1",
+                  "labels": [ { "text": "Occupation" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Unemployed" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Housewife" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Self Employed" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Civil Servant" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Public Servant" } ],
+                      "pairs": [ { "value": "5" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Legal Services" } ],
+                      "pairs": [ { "value": "6" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Farmer" } ],
+                      "pairs": [ { "value": "7" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Trader" } ],
+                      "pairs": [ { "value": "8" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Driver" } ],
+                      "pairs": [ { "value": "9" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Fisherman" } ],
+                      "pairs": [ { "value": "10" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Athlete" } ],
+                      "pairs": [ { "value": "11" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Teacher" } ],
+                      "pairs": [ { "value": "12" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Pensioner" } ],
+                      "pairs": [ { "value": "13" } ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FATHER_REC",
+          "labels": [ { "text": "Particulars of Father" } ],
+          "recordType": "3",
+          "occurrences": {
+            "required": true,
+            "maximum": 1
+          },
+          "items": [
+            {
+              "name": "Q15A_FATHER_NAME",
+              "labels": [ { "text": "Name in Full (Surname First)" } ],
+              "contentType": "alpha",
+              "length": 50
+            },
+            {
+              "name": "Q15B_FATHER_PHONE",
+              "labels": [ { "text": "Phone No." } ],
+              "contentType": "alpha",
+              "length": 11
+            },
+            {
+              "name": "Q16A_FATHER_ADDR",
+              "labels": [ { "text": "Address of Usual Place of Residence" } ],
+              "contentType": "alpha",
+              "length": 50
+            },
+            {
+              "name": "Q16B_FATHER_NIN",
+              "labels": [ { "text": "National ID" } ],
+              "contentType": "alpha",
+              "length": 11
+            },
+            {
+              "name": "Q17_FATHER_AGE",
+              "labels": [ { "text": "Age" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true
+            },
+            {
+              "name": "Q18_FATHER_NATI",
+              "labels": [ { "text": "Nationality" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q18_FATHER_NATI_VS1",
+                  "labels": [ { "text": "Nationality" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Nigerian" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Non Nigerian" } ],
+                      "pairs": [ { "value": "2" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q19A_FATHER_STATE",
+              "labels": [ { "text": "State of Origin (If Nigerian)" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "Q19A_FATHER_STATE_VS1",
+                  "labels": [ { "text": "State of Origin" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Abia" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Adamawa" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Akwa Ibom" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Anambra" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Bauchi" } ],
+                      "pairs": [ { "value": "5" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Bayelsa" } ],
+                      "pairs": [ { "value": "6" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Benue" } ],
+                      "pairs": [ { "value": "7" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Borno" } ],
+                      "pairs": [ { "value": "8" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Cross River" } ],
+                      "pairs": [ { "value": "9" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Delta" } ],
+                      "pairs": [ { "value": "10" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ebonyi" } ],
+                      "pairs": [ { "value": "11" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Edo" } ],
+                      "pairs": [ { "value": "12" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ekiti" } ],
+                      "pairs": [ { "value": "13" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Enugu" } ],
+                      "pairs": [ { "value": "14" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Gombe" } ],
+                      "pairs": [ { "value": "15" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Imo" } ],
+                      "pairs": [ { "value": "16" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Jigawa" } ],
+                      "pairs": [ { "value": "17" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kaduna" } ],
+                      "pairs": [ { "value": "18" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kano" } ],
+                      "pairs": [ { "value": "19" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Katsina" } ],
+                      "pairs": [ { "value": "20" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kebbi" } ],
+                      "pairs": [ { "value": "21" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kogi" } ],
+                      "pairs": [ { "value": "22" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kwara" } ],
+                      "pairs": [ { "value": "23" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Lagos" } ],
+                      "pairs": [ { "value": "24" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Nasarawa" } ],
+                      "pairs": [ { "value": "25" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Niger" } ],
+                      "pairs": [ { "value": "26" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ogun" } ],
+                      "pairs": [ { "value": "27" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ondo" } ],
+                      "pairs": [ { "value": "28" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Osun" } ],
+                      "pairs": [ { "value": "29" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Oyo" } ],
+                      "pairs": [ { "value": "30" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Plateau" } ],
+                      "pairs": [ { "value": "31" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Rivers" } ],
+                      "pairs": [ { "value": "32" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Sokoto" } ],
+                      "pairs": [ { "value": "33" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Taraba" } ],
+                      "pairs": [ { "value": "34" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Yobe" } ],
+                      "pairs": [ { "value": "35" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Zamfara" } ],
+                      "pairs": [ { "value": "36" } ]
+                    },
+                    {
+                      "labels": [ { "text": "FCT Abuja" } ],
+                      "pairs": [ { "value": "37" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q19B_FATHER_ORIGIN",
+              "labels": [ { "text": "Ethnic Origin" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "Q19B_FATHER_ORIGIN_VS1",
+                  "labels": [ { "text": "Ethnic Origin" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Hausa" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Yoruba" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Igbo" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Fulani" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ijaw (Izon)" } ],
+                      "pairs": [ { "value": "5" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Kanuri" } ],
+                      "pairs": [ { "value": "6" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ibibio" } ],
+                      "pairs": [ { "value": "7" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tiv" } ],
+                      "pairs": [ { "value": "8" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Edo (Bini)" } ],
+                      "pairs": [ { "value": "9" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Nupe" } ],
+                      "pairs": [ { "value": "10" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Urhobo" } ],
+                      "pairs": [ { "value": "11" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Igala" } ],
+                      "pairs": [ { "value": "12" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Idoma" } ],
+                      "pairs": [ { "value": "13" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ebira" } ],
+                      "pairs": [ { "value": "14" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Gbagyi (Gwari)" } ],
+                      "pairs": [ { "value": "15" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Jukun" } ],
+                      "pairs": [ { "value": "16" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Anang" } ],
+                      "pairs": [ { "value": "17" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Efik" } ],
+                      "pairs": [ { "value": "18" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Berom" } ],
+                      "pairs": [ { "value": "19" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Itsekiri" } ],
+                      "pairs": [ { "value": "20" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Esan" } ],
+                      "pairs": [ { "value": "21" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Isoko" } ],
+                      "pairs": [ { "value": "22" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Ekoi" } ],
+                      "pairs": [ { "value": "23" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Mumuye" } ],
+                      "pairs": [ { "value": "24" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Babur / Bura" } ],
+                      "pairs": [ { "value": "25" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tangale" } ],
+                      "pairs": [ { "value": "26" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tarok" } ],
+                      "pairs": [ { "value": "27" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Eggon" } ],
+                      "pairs": [ { "value": "28" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Other Nigerian Ethnic Group" } ],
+                      "pairs": [ { "value": "98" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Not Applicable (Non-Nigerian)" } ],
+                      "pairs": [ { "value": "99" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q20A_FATHER_LIT",
+              "labels": [ { "text": "Literate/Illiterate" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q20A_FATHER_LIT_VS1",
+                  "labels": [ { "text": "Literate/Illiterate" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Literate" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Illiterate" } ],
+                      "pairs": [ { "value": "2" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q20B_FATHER_EDU",
+              "labels": [ { "text": "Level of Education (If Literate)" } ],
+              "contentType": "numeric",
+              "length": 1,
+              "zeroFill": false,
+              "valueSets": [
+                {
+                  "name": "Q20B_FATHER_EDU_VS1",
+                  "labels": [ { "text": "Level of Education (If Literate)" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Quranic" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Primary School" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Secondary School" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Tertiary " } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Post Graduate" } ],
+                      "pairs": [ { "value": "5" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q20_FATHER_OCCU",
+              "labels": [ { "text": "Occupation" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "Q20_FATHER_OCCU_VS1",
+                  "labels": [ { "text": "Occupation" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Unemployed" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Housewife" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Self Employed" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Civil Servant" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Public Servant" } ],
+                      "pairs": [ { "value": "5" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Legal Services" } ],
+                      "pairs": [ { "value": "6" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Farmer" } ],
+                      "pairs": [ { "value": "7" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Trader" } ],
+                      "pairs": [ { "value": "8" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Driver" } ],
+                      "pairs": [ { "value": "9" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Fisherman" } ],
+                      "pairs": [ { "value": "10" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Athlete" } ],
+                      "pairs": [ { "value": "11" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Teacher" } ],
+                      "pairs": [ { "value": "12" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Pensioner" } ],
+                      "pairs": [ { "value": "13" } ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "INFORMANT_REC",
+          "labels": [ { "text": "Particulars of Informant" } ],
+          "recordType": "4",
+          "occurrences": {
+            "required": true,
+            "maximum": 1
+          },
+          "items": [
+            {
+              "name": "Q21_INFO_REL",
+              "labels": [ { "text": "Relationship to Child" } ],
+              "contentType": "numeric",
+              "length": 2,
+              "zeroFill": true,
+              "valueSets": [
+                {
+                  "name": "Q21_INFO_REL_VS1",
+                  "labels": [ { "text": "Relationship to Child" } ],
+                  "values": [
+                    {
+                      "labels": [ { "text": "Father" } ],
+                      "pairs": [ { "value": "1" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Mother" } ],
+                      "pairs": [ { "value": "2" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Relative" } ],
+                      "pairs": [ { "value": "3" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Health worker" } ],
+                      "pairs": [ { "value": "4" } ]
+                    },
+                    {
+                      "labels": [ { "text": "Social worker" } ],
+                      "pairs": [ { "value": "5" } ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Q22A_INFOR_NAME",
+              "labels": [ { "text": "Name in Full (Surname First)" } ],
+              "contentType": "alpha",
+              "length": 50
+            },
+            {
+              "name": "Q22B_INFOR_PHONE",
+              "labels": [ { "text": "Phone No." } ],
+              "contentType": "alpha",
+              "length": 11
+            },
+            {
+              "name": "Q23A_INFOR_ADDR",
+              "labels": [ { "text": "Address of Usual Place of Residence" } ],
+              "contentType": "alpha",
+              "length": 50
+            },
+            {
+              "name": "Q23B_INFOR_NIN_1",
+              "labels": [ { "text": "National ID" } ],
+              "contentType": "alpha",
+              "length": 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

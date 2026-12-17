@@ -1,0 +1,7 @@
+*.csdb
+*.csdb-journal
+*.bak
+*.pen
+*.apc
+*.mgf
+*.qsf
