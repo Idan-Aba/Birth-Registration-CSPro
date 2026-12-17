@@ -1,6 +1,6 @@
-# CSPro Registration App
+# Birth Registration
 
-CSPro application for household registration.
+CSPro application for Birth registration.
 
 ## Features
 - Auto-fill Registration Date (Day / Month / Year) with sysdate()
